@@ -1,0 +1,184 @@
+Here are some of the most commonly used **Windows Command Prompt (CMD)** commands, organized by category.
+
+## Navigation
+
+```cmd
+cd                  :: Show current directory
+cd foldername       :: Enter a folder
+cd ..               :: Go up one folder
+cd \                :: Go to root directory
+dir                 :: List files and folders
+dir /a              :: Show all files (including hidden)
+dir /ad             :: Show only directories
+tree                :: Display folder structure
+cls                 :: Clear the screen
+```
+
+## File Operations
+
+```cmd
+copy file1 file2            :: Copy a file
+move file1 folder           :: Move a file
+rename old.txt new.txt      :: Rename a file
+del file.txt                :: Delete a file
+type file.txt               :: Display file contents
+fc file1.txt file2.txt      :: Compare two files
+```
+
+## Folder Operations
+
+```cmd
+mkdir FolderName            :: Create a folder
+md FolderName               :: Same as mkdir
+rmdir FolderName            :: Remove an empty folder
+rd FolderName               :: Same as rmdir
+rmdir /s FolderName         :: Delete folder and contents
+```
+
+## System Information
+
+```cmd
+hostname                    :: Show computer name
+whoami                      :: Show current user
+systeminfo                  :: Display system information
+ver                         :: Show Windows version
+time                        :: Show or change time
+date                        :: Show or change date
+```
+
+## Network Commands
+
+```cmd
+ipconfig                    :: Display IP configuration
+ipconfig /all               :: Detailed network information
+ipconfig /release           :: Release IP
+ipconfig /renew             :: Renew IP
+ipconfig /flushdns          :: Clear DNS cache
+ping google.com             :: Test internet connection
+tracert google.com          :: Trace network route
+nslookup google.com         :: DNS lookup
+netstat -ano                :: Show network connections
+arp -a                      :: Show ARP table
+```
+
+## Process Management
+
+```cmd
+tasklist                    :: List running processes
+taskkill /PID 1234 /F       :: Kill process by PID
+taskkill /IM chrome.exe /F  :: Kill process by name
+```
+
+## Disk Commands
+
+```cmd
+diskpart                    :: Open DiskPart
+chkdsk                      :: Check disk
+wmic diskdrive list brief   :: List disks
+vol                         :: Show volume label
+```
+
+## Environment Variables
+
+```cmd
+set                         :: Show environment variables
+echo %PATH%                 :: Show PATH variable
+echo %USERNAME%             :: Current username
+echo %COMPUTERNAME%         :: Computer name
+echo %CD%                   :: Current directory
+```
+
+## User Management
+
+```cmd
+net user                    :: List users
+net user username           :: Show user details
+net localgroup              :: List local groups
+```
+
+## Shutdown Commands
+
+```cmd
+shutdown /s                 :: Shut down
+shutdown /r                 :: Restart
+shutdown /l                 :: Log off
+shutdown /a                 :: Abort shutdown
+```
+
+## Git Commands (from CMD)
+
+```cmd
+git --version
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+git init
+git clone <repository-url>
+git status
+git add .
+git commit -m "Initial commit"
+git branch
+git checkout branch-name
+git switch branch-name
+git merge branch-name
+git pull
+git push
+git log
+git diff
+git remote -v
+```
+
+## Search Commands
+
+```cmd
+where python                :: Find executable location
+where git
+find "text" file.txt        :: Search text in file
+findstr "text" *.txt        :: Search across files
+```
+
+## Help
+
+```cmd
+help                        :: List all CMD commands
+help copy                   :: Help for a specific command
+command /?                  :: Show syntax for a command
+```
+
+## Miscellaneous
+
+```cmd
+echo Hello                  :: Print text
+pause                       :: Wait for key press
+exit                        :: Close CMD
+start .                     :: Open current folder
+start file.txt              :: Open a file
+start https://google.com    :: Open a website
+assoc                       :: Show file associations
+driverquery                 :: List installed drivers
+```
+
+### To see every built-in CMD command
+
+Run:
+
+```cmd
+help
+```
+
+Or get help for a specific command:
+
+```cmd
+command /?
+```
+
+For example:
+
+```cmd
+dir /?
+copy /?
+xcopy /?
+robocopy /?
+git --help
+```
+
+These will display the available options and syntax for each command.
